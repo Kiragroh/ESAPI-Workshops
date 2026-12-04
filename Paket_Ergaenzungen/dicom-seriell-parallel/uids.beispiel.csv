@@ -1,0 +1,3 @@
+StudyInstanceUID;SeriesInstanceUID
+<StudyInstanceUID>;<SeriesInstanceUID der CT-Serie>
+<StudyInstanceUID>;<SeriesInstanceUID des Struktursatzes>

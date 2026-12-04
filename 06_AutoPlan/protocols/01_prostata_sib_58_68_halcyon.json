@@ -1,0 +1,113 @@
+{
+  "name": "Prostata SIB 58/68 Gy in 25 Fraktionen (Demo)",
+  "hinweis": "Demo-Protokoll für den Scripting Workshop. Zahlenwerte sind Beispielwerte und keine klinische Vorgabe.",
+
+  "prescription": { "fractions": 25, "dosePerFractionGy": 2.72 },
+  "acknowledgeNotices": true,
+
+  "roles": {
+    "ptv_high": ["PTV2_68", "PTV_68", "PTV68"],
+    "ptv_low":  ["PTV1_58", "PTV_58", "PTV58"],
+    "rectum":   ["Rectum", "Rektum"],
+    "bladder":  ["Bladder", "Blase", "Harnblase"],
+    "femur_l":  ["Femur_L", "FemoralHead_L", "Femurkopf_L"],
+    "femur_r":  ["Femur_R", "FemoralHead_R", "Femurkopf_R"],
+    "bowel":    ["Bowel", "Darm"]
+  },
+  "optional": ["femur_l", "femur_r", "bowel"],
+
+  "helpers": [
+    { "id": "zPTV58_opt",  "from": "ptv_low", "minus": "ptv_high", "minusMarginMm": 3 },
+    { "id": "zPTV58_far",  "from": "ptv_low", "minus": "ptv_high", "minusMarginMm": 10 },
+    { "id": "zRing",       "from": "ptv_low", "marginMm": 20, "minus": "ptv_low", "minusMarginMm": 3 },
+    { "id": "zRing2",      "from": "ptv_low", "marginMm": 45, "minus": "ptv_low", "minusMarginMm": 20 },
+    { "id": "zRectum_opt", "from": "rectum",  "minus": "ptv_low", "minusMarginMm": 2 },
+    { "id": "zBladder_opt","from": "bladder", "minus": "ptv_low", "minusMarginMm": 2 }
+  ],
+
+  "machine": { "id": "MEIN_HALCYON", "energy": "6X", "fluence": "FFF", "doseRate": 800, "technique": "ARC", "mlc": "SX2 MLC", "fixedJaws": true },
+  "models":  { "dose": "AAA_18.0.1", "optimizer": "PO_18.0.1", "gridCm": 0.25 },
+  "isocenter": "ptv_low",
+  "arcs": [
+    { "start": 181, "stop": 179, "direction": "CW",  "collimator": 15 },
+    { "start": 179, "stop": 181, "direction": "CCW", "collimator": 345 }
+  ],
+
+  "objectives": [
+    { "role": "ptv_high",     "type": "lower", "doseGy": 68.0, "volume": 100, "priority": 150 },
+    { "role": "ptv_high",     "type": "upper", "doseGy": 70.0, "volume": 0,   "priority": 140 },
+    { "role": "zPTV58_opt",   "type": "lower", "doseGy": 58.0, "volume": 100, "priority": 140 },
+    { "role": "zPTV58_far",   "type": "upper", "doseGy": 61.0, "volume": 2,   "priority": 110 },
+    { "role": "zRing",        "type": "upper", "doseGy": 56.0, "volume": 0,   "priority": 100 },
+    { "role": "zRing2",       "type": "upper", "doseGy": 40.0, "volume": 0,   "priority": 90 },
+    { "role": "zRectum_opt",  "type": "upper", "doseGy": 50.0, "volume": 3,   "priority": 95 },
+    { "role": "zRectum_opt",  "type": "upper", "doseGy": 40.0, "volume": 10,  "priority": 90 },
+    { "role": "zRectum_opt",  "type": "upper", "doseGy": 30.0, "volume": 22,  "priority": 90 },
+    { "role": "zRectum_opt",  "type": "upper", "doseGy": 20.0, "volume": 40,  "priority": 85 },
+    { "role": "zRectum_opt",  "type": "mean",  "doseGy": 18.0,                "priority": 80 },
+    { "role": "zBladder_opt", "type": "upper", "doseGy": 50.0, "volume": 3,   "priority": 85 },
+    { "role": "zBladder_opt", "type": "upper", "doseGy": 40.0, "volume": 8,   "priority": 80 },
+    { "role": "zBladder_opt", "type": "upper", "doseGy": 25.0, "volume": 20,  "priority": 80 },
+    { "role": "zBladder_opt", "type": "mean",  "doseGy": 12.0,                "priority": 70 },
+    { "role": "femur_l",      "type": "upper", "doseGy": 30.0, "volume": 0,   "priority": 60 },
+    { "role": "femur_r",      "type": "upper", "doseGy": 30.0, "volume": 0,   "priority": 60 },
+    { "role": "bowel",        "type": "upper", "doseGy": 40.0, "volume": 0,   "priority": 60 }
+  ],
+  "nto": { "priority": 100, "manual": false, "distanceMm": 5, "startPercent": 105, "endPercent": 60, "fallOff": 0.15 },
+  "optimizer": {
+    "hinweis": "Vorgaben für das Fenster 'Optimierung …'. start: noIntermediateDose | intermediateDose | cycles. repeat (Iterationen): continueWithPlanDose | continue | restart.",
+    "start": "noIntermediateDose",
+    "cycles": 2,
+    "repeat": "continueWithPlanDose",
+    "normalize": true
+  },
+
+  "normalization": { "role": "ptv_high", "volumePercent": 50, "doseGy": 68.0 },
+
+  "goals": [
+    { "role": "ptv_high",   "metric": "D98%",  "min": 64.6, "warn": 63.9 },
+    { "role": "ptv_high",   "metric": "D2%",   "max": 72.8, "warn": 74.1 },
+    { "role": "zPTV58_opt", "metric": "D98%",  "min": 55.1, "warn": 54.5 },
+    { "role": "rectum",     "metric": "V60Gy", "max": 15,   "warn": 20 },
+    { "role": "rectum",     "metric": "V50Gy", "max": 30,   "warn": 35 },
+    { "role": "rectum",     "metric": "V40Gy", "max": 32,   "warn": 38 },
+    { "role": "bladder",    "metric": "V60Gy", "max": 20,   "warn": 25 },
+    { "role": "bladder",    "metric": "V50Gy", "max": 35,   "warn": 40 },
+    { "role": "femur_l",    "metric": "D2%",   "max": 45,   "warn": 50 },
+    { "role": "femur_r",    "metric": "D2%",   "max": 45,   "warn": 50 },
+    { "role": "bowel",      "metric": "D2%",   "max": 50,   "warn": 55 }
+  ],
+
+  "refine": { "doseFactor": 0.9, "priorityStep": 30 },
+
+  "spots": {
+    "hinweis": "Je Dosislevel eigene Regeln. coldBelow/hotAbove sind Anteile des Levels. Hotspots des 58-Gy-Levels werden nur außerhalb der 10-mm-Übergangszone zum Boost gesucht. Löcher erst ab coldEdgeMm innerhalb des Regionsrands – direkt am PTV-Rand darf die Dosis abfallen.",
+    "minCm3": 0.1,
+    "coldEdgeMm": 2,
+    "regions": [
+      { "in": "ptv_high",   "levelGy": 68, "coldBelow": 0.985, "hotAbove": 1.02, "priority": 150 },
+      { "in": "zPTV58_opt", "levelGy": 58, "coldBelow": 0.99,                    "priority": 140 },
+      { "in": "zPTV58_far", "levelGy": 58,                     "hotAbove": 1.07, "priority": 110 },
+      { "in": "zRing",      "levelGy": 58,                     "hotAbove": 0.98, "priority": 100 }
+    ]
+  },
+
+  "kbp": {
+    "model": "model_prostata_sib_58_68.json",
+    "targetHigh": "ptv_high",
+    "targetLow": "ptv_low",
+    "roles": ["rectum", "bladder", "femur_l", "femur_r", "bowel"],
+    "trainingAliases": {
+      "ptv_high": ["PTV*68*", "PTV2_SIB*"],
+      "ptv_low":  ["PTV*58*", "PTV1_Pro*", "PTV1_PC*"],
+      "femur_l":  ["Femur*_L", "Femoral*_L", "Femur*li*"],
+      "femur_r":  ["Femur*_R", "Femoral*_R", "Femur*re*"]
+    },
+    "trainingExclude": ["PTV3*", "PTV4*", "PTV1a*", "PTV1b*", "*LAG*", "*union*", "*Meta*", "*LKM*"],
+    "volumes": [10, 25, 40, 60],
+    "doseFactor": 0.95,
+    "priority": 85,
+    "minDoseGy": 5,
+    "maxDoseGy": 52
+  }
+}

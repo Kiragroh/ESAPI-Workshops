@@ -1,0 +1,13 @@
+{
+  "RequestId": "beispiel-01",
+  "PatientId": "<ID eures Testpatienten>",
+  "CourseId": "<Kurs>",
+  "PlanId": "<Plan>",
+  "Metrics": [
+    { "Structure": "PTV*", "Metric": "D95%" },
+    { "Structure": "PTV*", "Metric": "D2%" },
+    { "Structure": "PTV*", "Metric": "Dmean" },
+    { "Structure": "<Risikoorgan>", "Metric": "V20Gy" },
+    { "Structure": "<Risikoorgan>", "Metric": "D2cc" }
+  ]
+}

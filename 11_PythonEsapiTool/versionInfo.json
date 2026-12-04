@@ -1,0 +1,6 @@
+{
+  "version": "1.0.2",
+  "product": "Scripting Summit PlanReportTool",
+  "company": "Eure Einrichtung (bitte eintragen)",
+  "description": "ESAPI-Standalone als Werkzeug fuer andere Programme (Auftrags-/Ergebnisdatei), nur lesend. Demo-Code, keine klinische Freigabe."
+}

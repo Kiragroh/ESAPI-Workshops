@@ -1,0 +1,24 @@
+name: Frage
+description: Eine Frage zum Workshop, zu einem Skript oder zu ESAPI
+labels: ["frage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Bitte keine Patientendaten, Zugangsdaten oder internen Server- und Pfadnamen. Für offene Diskussionen eignen sich auch die Discussions."
+  - type: textarea
+    id: frage
+    attributes:
+      label: Ihre Frage
+      description: Worum geht es? Was haben Sie schon versucht?
+    validations:
+      required: true
+  - type: input
+    id: datei
+    attributes:
+      label: Betroffenes Skript oder Ordner (optional)
+      placeholder: z. B. 02_PlanCheck/PlanCheck.cs
+  - type: input
+    id: version
+    attributes:
+      label: Eclipse-Version (optional)
+      placeholder: z. B. 18.0

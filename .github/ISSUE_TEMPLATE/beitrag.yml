@@ -1,0 +1,45 @@
+name: Beitrag ohne Git
+description: Eigenes Skript oder Material einreichen, Dateien als ZIP anhängen
+labels: ["beitrag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Teilen! Hängen Sie Ihre Dateien unten als ZIP an. Wir legen sie unter `beitraege/` ab und nennen Sie als Autorin oder Autor.
+        Mit dem Einreichen stimmen Sie der Veröffentlichung unter der MIT-Lizenz zu (oder nennen unten eine andere Open-Source-Lizenz). Details: CONTRIBUTING.md.
+  - type: input
+    id: titel
+    attributes:
+      label: Kurzer Titel
+    validations:
+      required: true
+  - type: input
+    id: autor
+    attributes:
+      label: Name und Klinik, wie sie genannt werden sollen (oder „anonym“)
+    validations:
+      required: true
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was macht es? Eclipse-Version, lesend oder schreibend, wie startet man es?
+    validations:
+      required: true
+  - type: textarea
+    id: dateien
+    attributes:
+      label: Dateien (ZIP hier hineinziehen)
+  - type: input
+    id: lizenz
+    attributes:
+      label: Lizenz
+      value: MIT
+  - type: checkboxes
+    id: pruefung
+    attributes:
+      label: Bestätigung
+      options:
+        - label: Der Beitrag enthält keine Patientendaten, keine Zugangsdaten und keine internen Server-, Rechner- oder Pfadnamen.
+          required: true
+        - label: Ich darf diesen Code teilen.
+          required: true

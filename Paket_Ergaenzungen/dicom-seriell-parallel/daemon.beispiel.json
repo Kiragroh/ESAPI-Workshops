@@ -1,0 +1,13 @@
+{
+  "_hinweis": "Dokumentationsadressen. In der lokalen Kopie bei daemon die einzelne IPv4-Adresse, den AE-Titel und den Port des DB-Service einsetzen. Bei client die konkrete lokale IPv4-Adresse des Skript-PCs, seinen AE-Titel und seinen Empfangsport eintragen. Der Storage-Sender muss dieselbe IP und denselben AE-Titel wie daemon verwenden.",
+  "daemon": {
+    "ae": "SKRIPT_DB",
+    "ip": "192.0.2.10",
+    "port": 51402
+  },
+  "client": {
+    "ae": "SKRIPT_PC",
+    "ip": "192.0.2.20",
+    "port": 9999
+  }
+}

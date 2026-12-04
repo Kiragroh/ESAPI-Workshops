@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.user
+__pycache__/
+*.pyc
+.env
+config.env
+*.ini
+!**/*.example.ini

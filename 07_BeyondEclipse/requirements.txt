@@ -1,0 +1,8 @@
+# Geprüft am 13.11.2026 mit Python 3.13
+requests>=2.31
+# Demo 7c (DICOM)
+pydicom==2.4.5
+pynetdicom==2.1.0
+numpy>=1.26
+# optional: Windows-Zertifikatsspeicher statt ARIA_FHIR_CA_BUNDLE
+truststore>=0.9
