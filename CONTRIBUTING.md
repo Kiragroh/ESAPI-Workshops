@@ -1,48 +1,48 @@
-# Beitragen
+# Contributing
 
-Danke, dass Sie etwas teilen möchten. Fragen, Ideen, Fehlerberichte und eigene Skripte sind gleich willkommen.
+Thank you for sharing. Questions, ideas, bug reports and your own scripts are all welcome. You may write in English or German.
 
-## Fragen und Ideen
+## Questions and ideas
 
-- **Discussions** eignen sich für offene Fragen, Erfahrungsaustausch und Ideen.
-- **Issues** eignen sich für einen konkreten Fehler in einem Skript oder für eine klar umrissene Frage zu einer Datei.
+- **Discussions** are for open questions, sharing experience and ideas.
+- **Issues** are for a concrete bug in a script, or for a clearly scoped question about one file.
 
-Bitte nennen Sie die Eclipse-Version, zum Beispiel 16.1, 17 oder 18. Sagen Sie außerdem, ob das Skript als Single-file, als Binary-Plug-in oder als Standalone-Programm läuft.
+Please name your Eclipse version, for example 16.1, 17 or 18. Also say whether the script runs as a single-file plug-in, a binary plug-in or a standalone executable.
 
-## Eigene Skripte und Material
+## Your own scripts and material
 
-### Mit Git (Pull Request)
+### With Git (pull request)
 
-1. Repository forken.
-2. Einen Ordner `beitraege/<kurzer-name>/` anlegen. Als Vorlage dient [beitraege/_vorlage](beitraege/_vorlage/README.md).
-3. Mindestens eine `README.md` und Ihre Dateien hineinlegen.
-4. Pull Request öffnen. Die Checkliste im Pull Request hilft beim Prüfen.
+1. Fork the repository.
+2. Create a folder `community-contributions/<short-name>/`. Use [community-contributions/_template](community-contributions/_template/README.md) as a starting point.
+3. Put at least a `README.md` and your files into it.
+4. Open a pull request. The checklist in the pull request helps with the review.
 
-### Ohne Git
+### Without Git
 
-Öffnen Sie ein [Issue „Beitrag“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=beitrag.yml) und hängen Sie die Dateien als ZIP an. Wir legen sie dann in `beitraege/` ab und nennen Sie als Autorin oder Autor.
+Open a [contribution issue](https://github.com/Kiragroh/ESAPI-Workshops/issues/new?template=contribution.yml) and attach your files as a ZIP. We will put them into `community-contributions/` and name you as the author.
 
-### Was in einen Beitrag gehört
+### What a contribution should contain
 
-- Eine kurze README: Was macht das Skript, für welche Eclipse-Version, liest oder schreibt es, wie startet man es?
-- Quelltext statt fertiger DLL oder EXE. Kompilierte Dateien nehmen wir nicht an.
-- Bei schreibenden Skripten: Vorschau vor der Änderung, neue Objekte mit erkennbarem Präfix (z. B. `z`), kein automatisches Speichern.
+- A short README: What does the script do, for which Eclipse version, does it read or write, how do you start it?
+- Source code instead of a ready-made DLL or EXE. We do not accept compiled files.
+- For write-enabled scripts: a preview before the change, new objects with a recognizable prefix (e.g. `z`), no automatic saving.
 
-### Was auf keinen Fall hineingehört
+### What must never be in it
 
-- **Patientendaten jeder Art:** Namen, IDs, Geburtsdaten, Bilder mit Patientenbezug, DICOM-Dateien echter Patienten, Screenshots mit Patientenkopf. Erfundene oder anonymisierte Testdaten sind in Ordnung, wenn sie als solche gekennzeichnet sind.
-- **Zugangsdaten:** Passwörter, API-Schlüssel, Tokens, Client-Secrets. Verwenden Sie Beispieldateien wie `config.example.env`.
-- **Interne Infrastruktur:** Server- und Rechnernamen, interne IP-Adressen, Netzlaufwerkspfade, AE-Titel Ihres Hauses. Nutzen Sie Platzhalter wie `192.0.2.10` oder `<SERVER>`.
-- Code, an dem Sie keine Rechte haben, oder Varian-Dateien wie DLLs und Hilfedateien.
+- **Patient data of any kind:** names, IDs, dates of birth, images that identify a patient, DICOM files of real patients, screenshots with a patient header. Invented or anonymized test data are fine if they are marked as such.
+- **Credentials:** passwords, API keys, tokens, client secrets. Use example files such as `config.example.env`.
+- **Internal infrastructure:** server and computer names, internal IP addresses, network share paths, AE titles of your clinic. Use placeholders such as `192.0.2.10` or `<SERVER>`.
+- Code you have no rights to, or Varian files such as DLLs and help files.
 
-## Lizenz der Beiträge
+## License of contributions
 
-Mit einem Beitrag stimmen Sie zu, dass er unter der [MIT-Lizenz](LICENSE) veröffentlicht wird, es sei denn, Ihre README nennt eine andere Open-Source-Lizenz. Sie bleiben Urheberin oder Urheber. Klären Sie vorher, ob Sie den Code teilen dürfen, zum Beispiel mit Ihrem Arbeitgeber.
+By contributing you agree that your contribution is published under the [MIT license](LICENSE), unless your README names another open-source license. You remain the author. Check beforehand whether you may share the code, for example with your employer.
 
-## Umgang miteinander
+## How we treat each other
 
-Freundlich, sachlich, hilfsbereit. Hier treffen Einsteiger auf Profis. Jede ernst gemeinte Frage ist willkommen.
+Friendly, factual, helpful. Beginners meet experts here. Every honest question is welcome.
 
-## Klinischer Hinweis
+## Clinical note
 
-Nichts in diesem Repository ist klinisch freigegeben. Wer ein Skript klinisch einsetzt, übernimmt die Prüfung und Freigabe nach den Regeln des eigenen Hauses.
+Nothing in this repository is clinically released. Whoever uses a script clinically takes on its testing and release under the rules of their own clinic.

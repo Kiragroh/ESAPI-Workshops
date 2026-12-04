@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Diskutieren, Ideen, Erfahrungen
-    url: https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions
-    about: Offene Fragen und Austausch mit den anderen Teilnehmenden
+  - name: Discussions, ideas, experience
+    url: https://github.com/Kiragroh/ESAPI-Workshops/discussions
+    about: Open questions and exchange with other workshop participants and ESAPI users

@@ -1,0 +1,45 @@
+name: Contribution without Git
+description: Submit your own script or material, attach the files as a ZIP
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing! Attach your files below as a ZIP. We will put them under `community-contributions/` and name you as the author.
+        By submitting you agree to publication under the MIT license (or name another open-source license below). Details: CONTRIBUTING.md.
+  - type: input
+    id: title
+    attributes:
+      label: Short title
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Name and clinic as they should be credited (or "anonymous")
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do? Eclipse version, read-only or write-enabled, how do you start it?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files (drag the ZIP here)
+  - type: input
+    id: license
+    attributes:
+      label: License
+      value: MIT
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: The contribution contains no patient data, no credentials and no internal server, computer or path names.
+          required: true
+        - label: I may share this code.
+          required: true

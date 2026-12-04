@@ -1,0 +1,32 @@
+name: Bug in a script
+description: A script behaves differently than described
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please no patient data (also not in error messages or screenshots) and no internal server or path names."
+  - type: input
+    id: file
+    attributes:
+      label: Script
+      placeholder: e.g. Extra-Helpers/MarkerCross.cs
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Eclipse version and how you started it
+      placeholder: e.g. 18.0, Tools > Scripts
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Error message (cleaned)
+      render: text

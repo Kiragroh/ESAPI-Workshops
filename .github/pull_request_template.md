@@ -1,11 +1,11 @@
-## Was bringt dieser Beitrag?
+## What does this contribution add?
 
-<!-- Kurz: was, für welche Eclipse-Version, lesend oder schreibend -->
+<!-- Briefly: what, for which Eclipse version, read-only or write-enabled -->
 
-## Checkliste
+## Checklist
 
-- [ ] eigener Ordner unter `beitraege/` mit `README.md` (oder Korrektur an einer bestehenden Datei)
-- [ ] keine Patientendaten (auch nicht in Screenshots, Logs, Beispieldateien)
-- [ ] keine Zugangsdaten, keine internen Server-, Rechner- oder Pfadnamen
-- [ ] Quelltext statt DLL/EXE
-- [ ] ich darf den Code teilen; Lizenz MIT oder in der README genannt
+- [ ] own folder under `community-contributions/` with a `README.md` (or a fix to an existing file)
+- [ ] no patient data (also not in screenshots, logs, example files)
+- [ ] no credentials, no internal server, computer or path names
+- [ ] source code instead of DLL/EXE
+- [ ] I may share this code; license MIT or named in the README

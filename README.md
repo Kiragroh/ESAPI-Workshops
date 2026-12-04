@@ -1,40 +1,41 @@
-# ESAPI-Workshop Leipzig 2026 – Skriptsammlung zum Mitmachen
+# ESAPI Workshops – scripts to read, run and share
 
-Beispielskripte aus dem Eclipse Scripting API Workshop *Automatisierung und Innovation in der Strahlentherapie* (1. und 2. Dezember 2026, Leipzig). Dazu kommt ein Platz für Fragen, Ideen und eigene Skripte aller, die dabei waren, und aller, die mit ESAPI arbeiten.
+Example scripts for the Varian Eclipse Scripting API (ESAPI) from workshops, plus small helpers, older examples, and a place where everyone who works with ESAPI can ask questions and share their own scripts.
 
-> **Demo-Code, keine klinische Freigabe.** Grenzwerte sind Beispielwerte. Probieren Sie schreibende Skripte nur auf einem Test- oder Forschungssystem mit einem Testpatienten Ihrer Klinik aus. Behandeln Sie sie nach Ihrem hausinternen Freigabeprozess.
+> **Demo code, not clinically released.** Limits are example values. Try write-enabled scripts only on a test or research system with a test patient of your own clinic, and treat them under your clinic's release process.
 
-## Was hier liegt
+## What is here
 
-| Ordner | Inhalt |
+| Folder | Content |
 |---|---|
-| [01_HelloPlan](01_HelloPlan/README.md) bis [12_SqlInEsapi](12_SqlInEsapi/README.md) | Die Demo-Leiter aus dem Workshop, von „Plan lesen“ bis „ESAPI mit Python und SQL koppeln“. Übersicht, Reihenfolge und Aufbau stehen in [DEMOS.md](DEMOS.md). |
-| [Paket_Ergaenzungen](Paket_Ergaenzungen) | Zusatzbeispiele aus den Vorträgen: Parameteransicht, DICOM seriell und parallel, ESAPI-Hilfe als Markdown, Portal Dosimetry zusammen mit ESAPI, RapidArc-QA. |
-| [Paket_Ergaenzungen/kleine-helfer](Paket_Ergaenzungen/kleine-helfer/README.md) | **Neu nach dem Workshop:** drei kurze, kommentierte Skripte: Tisch einfügen, Lasermarkierungen eines Markers als Struktur, HU-Schwelle für Acuros |
-| [skill/esapi-workshop](skill/esapi-workshop) | Anleitung für KI-Assistenten, die mit diesen Beispielen arbeiten |
-| [_shared](_shared) | Gemeinsames UI-Kit und Bauskripte |
-| [beitraege](beitraege/README.md) | **Ihre Skripte**, eingereicht von Teilnehmenden und der Community |
+| [Leipzig-Workshop-2026](Leipzig-Workshop-2026/README.md) | The full example package of the workshop *Automation and Innovation in Radiotherapy* (Leipzig, 1–2 December 2026): a demo ladder from "read a plan" to "couple ESAPI with Python and SQL", supplements from the talks, a shared UI kit, and a skill for AI assistants |
+| [Extra-Helpers](Extra-Helpers/README.md) | Three short, commented single-file plug-ins: insert a couch and measure its position, laser marks of a marker as a structure, HU-threshold structure for Acuros |
+| [Legacy](Legacy/README.md) | Older small ESAPI examples (Eclipse 15/16 era) that used to live in separate repositories: beam naming, margins, dose holes, SRS metrics, DVH export and more |
+| [community-contributions](community-contributions/README.md) | **Your scripts**, from workshop participants and the ESAPI community |
 
-Verwandte Repos:
-- [ESAPI-Runner-Hub](https://github.com/Kiragroh/ESAPI-Runner-Hub): Skripte außerhalb von Eclipse starten und testen.
-- [ESAPI_ThreeViews](https://github.com/Kiragroh/ESAPI_ThreeViews): drei Schnittebenen mit Isodosen als Bild.
+New here? Start with [01_HelloPlan](Leipzig-Workshop-2026/01_HelloPlan/README.md) and the [first steps](Leipzig-Workshop-2026/DEMOS.md).
 
-## Mitmachen
+Related repositories:
+- [ESAPI-Runner-Hub](https://github.com/Kiragroh/ESAPI-Runner-Hub): start and test scripts outside Eclipse.
+- [ESAPI_ThreeViews](https://github.com/Kiragroh/ESAPI_ThreeViews): three slice views with isodoses as an image.
+- [ESAPI_ClassLibraryAddons](https://github.com/Kiragroh/ESAPI_ClassLibraryAddons): helper library used by some legacy examples.
 
-Sie müssen nicht programmieren können, um hier etwas beizutragen.
+## Take part
 
-| Sie möchten … | So geht's |
+You do not need to be a programmer to contribute.
+
+| You want to … | How |
 |---|---|
-| eine **Frage** stellen, zum Workshop, zu einem Skript oder zu ESAPI allgemein | [Discussions › Fragen](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/q-a) oder ein [Issue „Frage“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=frage.yml) |
-| eine **Idee** oder einen Wunsch nach einem Beispiel teilen | [Discussions › Ideen](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/ideas) |
-| einen **Fehler** in einem Skript melden | [Issue „Fehler“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=fehler.yml) |
-| ein **eigenes Skript** oder Material teilen | Pull Request in den Ordner [beitraege](beitraege/README.md). Ohne Git geht es auch: [Issue „Beitrag“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=beitrag.yml) öffnen und die Dateien als ZIP anhängen. |
-| zeigen, was Sie mit den Beispielen gebaut haben | [Discussions › Show and tell](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/show-and-tell) |
+| ask a **question** about a workshop, a script or ESAPI in general | [Discussions › Q&A](https://github.com/Kiragroh/ESAPI-Workshops/discussions/categories/q-a) or a [question issue](https://github.com/Kiragroh/ESAPI-Workshops/issues/new?template=question.yml) |
+| share an **idea** or ask for an example | [Discussions › Ideas](https://github.com/Kiragroh/ESAPI-Workshops/discussions/categories/ideas) |
+| report a **bug** in a script | [Bug issue](https://github.com/Kiragroh/ESAPI-Workshops/issues/new?template=bug.yml) |
+| share **your own script** or material | A pull request into [community-contributions](community-contributions/README.md). Without Git: open a [contribution issue](https://github.com/Kiragroh/ESAPI-Workshops/issues/new?template=contribution.yml) and attach your files as a ZIP. |
+| show what you built with the examples | [Discussions › Show and tell](https://github.com/Kiragroh/ESAPI-Workshops/discussions/categories/show-and-tell) |
 
-Was in einen Beitrag gehört und was auf keinen Fall, steht in [CONTRIBUTING.md](CONTRIBUTING.md). Kurz: **keine Patientendaten, keine Zugangsdaten, keine internen Server- oder Rechnernamen.**
+What belongs in a contribution and what never does is described in [CONTRIBUTING.md](CONTRIBUTING.md). In short: **no patient data, no credentials, no internal server or computer names.** Questions and contributions in German are welcome too.
 
-## Lizenz
+## License
 
-Beispielskripte © 2026 Maximilian Grohmann, MIT-Lizenz, siehe [LICENSE](LICENSE). Beiträge im Ordner `beitraege` gehören ihren Autorinnen und Autoren. Sie stehen unter der MIT-Lizenz, wenn der Beitrag nichts anderes angibt.
+Example scripts © 2026 Maximilian Grohmann, MIT license, see [LICENSE](LICENSE). Contributions in `community-contributions` belong to their authors and are under the MIT license unless the contribution says otherwise. Some legacy files contain third-party code with its own license; see [Legacy](Legacy/README.md#licenses).
 
-Eclipse, ARIA und Portal Dosimetry sind Produkte von Varian, a Siemens Healthineers company. Dieses Repository ist privat entstanden und gehört nicht zu Varian.
+Eclipse, ARIA and Portal Dosimetry are products of Varian, a Siemens Healthineers company. This repository was created privately and is not a Varian product.

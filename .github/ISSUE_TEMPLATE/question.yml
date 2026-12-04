@@ -1,0 +1,24 @@
+name: Question
+description: A question about a workshop, a script or ESAPI in general
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please no patient data, credentials or internal server and path names. For open discussions you can also use Discussions. English or German are both fine."
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What is it about? What have you tried already?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Script or folder concerned (optional)
+      placeholder: e.g. Leipzig-Workshop-2026/02_PlanCheck/PlanCheck.cs
+  - type: input
+    id: version
+    attributes:
+      label: Eclipse version (optional)
+      placeholder: e.g. 18.0
