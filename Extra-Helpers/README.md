@@ -55,13 +55,13 @@ The scripts write. Eclipse therefore needs the approval for write-enabled script
 
 As of 4 December 2026:
 
-- The English files were compiled with C# 5 against ESAPI 18.0, without errors or warnings.
-- Their logic is the same as in the German versions shown at the workshop. For the German versions, the read-only preview (`SelfTest`) ran through the ESAPI-Runner-Hub under Eclipse 18 on the Varian test patient, on one head-and-neck case and one prostate case. All runs ended with exit code 0:
+- The files were compiled with C# 5 against ESAPI 18.0, without errors or warnings.
+- The read-only preview (`SelfTest`, run from a copy without the write flag) ran through the ESAPI-Runner-Hub under Eclipse 18 on the Varian test patient, on one head-and-neck case and one prostate case. All six runs ended with exit code 0. The German workshop versions gave the same results.
 
 | Script | Result of the preview |
 |---|---|
 | InsertCouch | Both cases already have a Halcyon couch. The preview detects it and stops. The message from Eclipse is shown. |
-| HuThresholdStructure | Head and neck: highest value 8172 HU, 1737 voxels from 1600 HU (about 7.0 cm³). Prostate: 54 voxels (about 0.19 cm³). The preview takes less than 1 s. |
+| HuThresholdStructure | Head and neck: highest value 8172 HU, 1737 voxels from 1600 HU (about 7.0 cm³). Prostate: highest value 1655 HU, 54 voxels (about 0.19 cm³). The preview takes a few seconds. Because the copy has no write flag, it correctly reports that Eclipse would not allow the change. |
 | MarkerCross | Neither case has a marker. The preview reports this correctly. The path with a marker has not been run natively. |
 
 **Not tested:** the writing itself, i.e. inserting and shifting the couch, creating the cross, and the body search with restore. That needs a person at the screen.
