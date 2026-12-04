@@ -20,7 +20,7 @@ Bitte nennen Sie die Eclipse-Version, zum Beispiel 16.1, 17 oder 18. Sagen Sie a
 
 ### Ohne Git
 
-Öffnen Sie ein [Issue „Beitrag“](../../issues/new?template=beitrag.yml) und hängen Sie die Dateien als ZIP an. Wir legen sie dann in `beitraege/` ab und nennen Sie als Autorin oder Autor.
+Öffnen Sie ein [Issue „Beitrag“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=beitrag.yml) und hängen Sie die Dateien als ZIP an. Wir legen sie dann in `beitraege/` ab und nennen Sie als Autorin oder Autor.
 
 ### Was in einen Beitrag gehört
 

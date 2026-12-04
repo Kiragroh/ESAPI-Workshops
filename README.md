@@ -25,11 +25,11 @@ Sie müssen nicht programmieren können, um hier etwas beizutragen.
 
 | Sie möchten … | So geht's |
 |---|---|
-| eine **Frage** stellen, zum Workshop, zu einem Skript oder zu ESAPI allgemein | [Discussions › Fragen](../../discussions/categories/q-a) oder ein [Issue „Frage“](../../issues/new?template=frage.yml) |
-| eine **Idee** oder einen Wunsch nach einem Beispiel teilen | [Discussions › Ideen](../../discussions/categories/ideas) |
-| einen **Fehler** in einem Skript melden | [Issue „Fehler“](../../issues/new?template=fehler.yml) |
-| ein **eigenes Skript** oder Material teilen | Pull Request in den Ordner [beitraege](beitraege/README.md). Ohne Git geht es auch: [Issue „Beitrag“](../../issues/new?template=beitrag.yml) öffnen und die Dateien als ZIP anhängen. |
-| zeigen, was Sie mit den Beispielen gebaut haben | [Discussions › Show and tell](../../discussions/categories/show-and-tell) |
+| eine **Frage** stellen, zum Workshop, zu einem Skript oder zu ESAPI allgemein | [Discussions › Fragen](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/q-a) oder ein [Issue „Frage“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=frage.yml) |
+| eine **Idee** oder einen Wunsch nach einem Beispiel teilen | [Discussions › Ideen](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/ideas) |
+| einen **Fehler** in einem Skript melden | [Issue „Fehler“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=fehler.yml) |
+| ein **eigenes Skript** oder Material teilen | Pull Request in den Ordner [beitraege](beitraege/README.md). Ohne Git geht es auch: [Issue „Beitrag“](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/issues/new?template=beitrag.yml) öffnen und die Dateien als ZIP anhängen. |
+| zeigen, was Sie mit den Beispielen gebaut haben | [Discussions › Show and tell](https://github.com/Kiragroh/ESAPI-Workshop-Leipzig-2026/discussions/categories/show-and-tell) |
 
 Was in einen Beitrag gehört und was auf keinen Fall, steht in [CONTRIBUTING.md](CONTRIBUTING.md). Kurz: **keine Patientendaten, keine Zugangsdaten, keine internen Server- oder Rechnernamen.**
 
