@@ -10,6 +10,8 @@ Three short, heavily commented single-file plug-ins for Eclipse. They come from 
 
 The pictures are schematic. They use a drawn phantom, not patient images.
 
+Also in this folder, but not an ESAPI script: [AURA-LiveTreatmentLists](AURA-LiveTreatmentLists/README.md) explains how to get the German DIN treatment list right after the last treatment of the day, and how to fetch several report PDFs in parallel with PowerShell.
+
 ### InsertCouch
 
 ![InsertCouch: couch model above the CT couch, gap measured in one voxel column](images/insert-couch.png)

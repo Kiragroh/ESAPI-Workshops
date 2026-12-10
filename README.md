@@ -9,7 +9,7 @@ Example scripts for the Varian Eclipse Scripting API (ESAPI) from workshops, plu
 | Folder | Content |
 |---|---|
 | [Leipzig-Workshop-2026](Leipzig-Workshop-2026/README.md) | The full example package of the workshop *Automation and Innovation in Radiotherapy* (Leipzig, 1–2 December 2026): a demo ladder from "read a plan" to "couple ESAPI with Python and SQL", supplements from the talks, a shared UI kit, and a skill for AI assistants |
-| [Extra-Helpers](Extra-Helpers/README.md) | Three short, commented single-file plug-ins: insert a couch and measure its position, laser marks of a marker as a structure, HU-threshold structure for Acuros |
+| [Extra-Helpers](Extra-Helpers/README.md) | Three short, commented single-file plug-ins: insert a couch and measure its position, laser marks of a marker as a structure, HU-threshold structure for Acuros. Plus a note on [same-day treatment lists](Extra-Helpers/AURA-LiveTreatmentLists/README.md) from the AURA German DIN report |
 | [Legacy](Legacy/README.md) | Older small ESAPI examples (Eclipse 15/16 era) that used to live in separate repositories: beam naming, margins, dose holes, SRS metrics, DVH export and more |
 | [community-contributions](community-contributions/README.md) | **Your scripts**, from workshop participants and the ESAPI community |
 
